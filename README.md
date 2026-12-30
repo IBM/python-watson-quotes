@@ -1,0 +1,39 @@
+# watson-quotes
+
+Famous quotes from Thomas Watson and other IBMers. Built as a simple package for
+practicing publishing to PyPI.
+
+> Attributions are the commonly cited ones; some are of uncertain provenance.
+
+## Usage
+
+```python
+from watson_quotes import all_quotes, by_author, random_quote
+
+print(random_quote())
+for q in by_author("Watson"):
+    print(q)
+```
+
+```console
+$ watson-quotes              # all quotes
+$ watson-quotes --random     # one random quote
+$ watson-quotes -a Gerstner  # filter by author
+$ python -m watson_quotes
+```
+
+## Development and publishing
+
+```console
+$ uv venv && source .venv/bin/activate
+$ uv pip install -e . pytest build twine
+$ pytest
+$ python -m build
+$ twine check dist/*
+$ twine upload --repository testpypi dist/*   # practice run on TestPyPI
+$ twine upload dist/*                         # real PyPI
+```
+
+The name `watson-quotes` may already be taken on PyPI; change `name` in
+`pyproject.toml` if so. Bump `__version__` in `src/watson_quotes/__init__.py`
+for each upload, since PyPI does not allow re-uploading a version.

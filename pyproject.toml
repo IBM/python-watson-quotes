@@ -1,0 +1,28 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "watson-quotes"
+dynamic = ["version"]
+description = "Famous quotes from Thomas Watson and other IBMers."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "Apache-2.0"
+keywords = ["ibm", "watson", "quotes"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+
+[project.scripts]
+watson-quotes = "watson_quotes.cli:main"
+
+[tool.hatch.version]
+path = "src/watson_quotes/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/watson_quotes"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
