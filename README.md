@@ -3,6 +3,9 @@
 Famous quotes from Thomas Watson and other IBMers. Built as a simple package for
 practicing publishing to PyPI.
 
+> **Note:** This module exists only to test the PyPI publishing process. It is
+> not intended or expected for production use.
+
 > Attributions are the commonly cited ones; some are of uncertain provenance.
 
 ## Usage
