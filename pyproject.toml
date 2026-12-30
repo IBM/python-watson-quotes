@@ -3,17 +3,22 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "watson-quotes"
+name = "ibm-watson-quotes"
 dynamic = ["version"]
 description = "Famous quotes from Thomas Watson and other IBMers."
 readme = "README.md"
 requires-python = ">=3.9"
 license = "Apache-2.0"
+authors = [{ name = "IBM" }]
 keywords = ["ibm", "watson", "quotes"]
 classifiers = [
     "Programming Language :: Python :: 3",
     "Operating System :: OS Independent",
 ]
+
+[project.urls]
+Homepage = "https://github.com/IBM/python-watson-quotes"
+Issues = "https://github.com/IBM/python-watson-quotes/issues"
 
 [project.scripts]
 watson-quotes = "watson_quotes.cli:main"

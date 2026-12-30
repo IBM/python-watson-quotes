@@ -1,4 +1,4 @@
-# watson-quotes
+# ibm-watson-quotes
 
 Famous quotes from Thomas Watson and other IBMers. Built as a simple package for
 practicing publishing to PyPI.
@@ -37,6 +37,10 @@ $ twine upload --repository testpypi dist/*   # practice run on TestPyPI
 $ twine upload dist/*                         # real PyPI
 ```
 
-The name `watson-quotes` may already be taken on PyPI; change `name` in
-`pyproject.toml` if so. Bump `__version__` in `src/watson_quotes/__init__.py`
-for each upload, since PyPI does not allow re-uploading a version.
+The distribution is named `ibm-watson-quotes` (install with
+`pip install ibm-watson-quotes`; import as `watson_quotes`). PyPI has no
+namespaces, so publishing under the IBM organization means the project must be
+created in (or transferred to) the IBM organization on PyPI, and the uploading
+account or token must have rights there. Bump `__version__` in
+`src/watson_quotes/__init__.py` for each upload, since PyPI does not allow
+re-uploading a version.
